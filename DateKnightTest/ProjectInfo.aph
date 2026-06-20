@@ -1,0 +1,19 @@
+<ProjectInfo Version="1">
+  <Signature>BAE94EAE6E135CF0588B95F940E4F6F2EC0AF8056B9CF12987626020C44C6730</Signature>
+  <Content>
+    <Project Guid="aa12fc1d-ca15-4732-b2d4-55e5b859ce47">
+      <DisplayName Value="DateKnightTest"/>
+      <DetailName Value=""/>
+      <MainProjectGuid Value="4e604158-fd0f-4f4c-9cf6-6948e713e2c9"/>
+      <IconType Value="0"/>
+      <IdProjectIcon Value="00000000-0000-0000-0000-000000000000"/>
+      <ScmProviderGuid Value="0745c2ee-abe3-451b-934e-7f597f56c0d7"/>
+      <ScmConfiguration Value=""/>
+      <CreationTimeStamp Value="639175159200600610"/>
+      <PartitionHash Value="89A0E504DAB554470B5AE004ACE4A0FDB15830F338EC26FA349E21EE071CC148"/>
+      <SaveFileVersion Value="60"/>
+      <ProjectType Value="0"/>
+      <IsOnlineProject Value="False"/>
+    </Project>
+  </Content>
+</ProjectInfo>
